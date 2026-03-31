@@ -1,0 +1,16 @@
+{
+  "name": "get_linkedin_posts",
+  "description": "Fetch recent posts from a LinkedIn profile using Apify. Returns a list of posts with text, date, likes, comments, and URL.",
+  "entrypoint": "run.py",
+  "async": true,
+  "parameters": {
+    "username": {
+      "type": "string",
+      "description": "LinkedIn profile URL (e.g. https://www.linkedin.com/in/username/)"
+    },
+    "limit": {
+      "type": "integer",
+      "description": "Maximum number of posts to fetch (default: 10)"
+    }
+  }
+}
