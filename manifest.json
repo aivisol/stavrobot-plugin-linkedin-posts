@@ -1,0 +1,11 @@
+{
+  "name": "linkedin-posts",
+  "description": "Scrapes LinkedIn profile posts using the Apify apimaestro/linkedin-profile-posts actor.",
+  "instructions": "Set your Apify API token in config: configure the plugin with your token from https://console.apify.com/settings/integrations",
+  "config": {
+    "apify_api_key": {
+      "description": "Apify API token (from https://console.apify.com/settings/integrations)",
+      "required": true
+    }
+  }
+}
