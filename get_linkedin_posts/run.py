@@ -21,8 +21,9 @@ def main() -> None:
     token = config["apify_api_key"]
     params = json.load(sys.stdin)
 
-    username = params["username"]
+    username = params["profile_url"]
     limit = params.get("limit", 10)
+    page_number = params.get("page_number", 1)
 
     headers = {"Content-Type": "application/json"}
     auth = {"token": token}
@@ -32,7 +33,7 @@ def main() -> None:
         f"{APIFY_BASE}/acts/{ACTOR_ID}/runs",
         params=auth,
         headers=headers,
-        json={"username": username, "limit": limit},
+        json={"username": username, "limit": limit, "page_number": page_number},
         timeout=30,
     )
     run_resp.raise_for_status()
